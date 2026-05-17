@@ -1,4 +1,4 @@
-# @appneural/plugin-productivity
+# @appneural/cli-plugin-productivity
 
 plugin-productivity plugin for APPNEURAL CLI
 
